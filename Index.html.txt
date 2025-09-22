@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Equinox • Eclipse Portal — Seeds & Practice</title>
+  <meta name="description" content="A practical guide and daily practice for planting 3D & evolutionary seeds during an equinox + eclipse portal. Short ritual, daily micro-practice, noise-reduction tips and tools." />
+
+  <!-- Simple styling, light/dark toggle -->
+  <style>
+    :root{
+      --bg:#0f1720; --card:#0b1220; --muted:#94a3b8; --accent:#7dd3fc; --white:#e6eef6;
+      --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+      --max-width:940px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; background:
+      radial-gradient(1200px 600px at 10% 10%, rgba(125,211,252,0.04), transparent 6%),
+      linear-gradient(180deg,#021022 0%, #071226 40%, #071829 100%);
+      color:var(--white); -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:28px;
+    }
+
+    .wrap{max-width:var(--max-width); margin:0 auto; display:grid; gap:20px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:54px;height:54px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;color:#022232}
+    h1{font-size:20px;margin:0}
+    p.lead{margin:6px 0 0;color:var(--muted);font-size:14px}
+
+    main{display:grid;grid-template-columns:1fr 340px; gap:20px}
+    @media (max-width:980px){ main{grid-template-columns:1fr} }
+
+    section.card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius); padding:18px; box-shadow: 0 6px 24px rgba(2,6,23,0.55);
+      border: 1px solid rgba(255,255,255,0.03);
+      backdrop-filter: blur(6px);
+    }
+
+    .muted{color:var(--muted); font-size:13px}
+    h2{margin:0 0 8px 0;font-size:18px}
+    ul.clean{padding-left:18px;margin:8px 0}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .btn{
+      display:inline-flex; gap:8px; align-items:center; padding:8px 12px; border-radius:10px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.04); color:var(--white); cursor:pointer; font-weight:600; font-size:14px;
+    }
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06); color:var(--accent)}
+    .seed-pill{display:inline-flex;gap:8px;padding:8px 10px;border-radius:999px;background:var(--glass);border:1px solid rgba(255,255,255,0.02)}
+    .tiny{font-size:13px;color:var(--muted)}
+
+    /* accordion */
+    .accordion-item{margin-top:12px}
+    .acc-head{display:flex;justify-content:space-between;align-items:center;cursor:pointer;padding:10px;border-radius:10px;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.02)}
+    .acc-body{padding:12px;font-size:14px;color:var(--muted); display:none}
+    .acc-body.show{display:block}
+
+    footer{display:flex;justify-content:space-between;align-items:center;padding:18px 0;color:var(--muted);font-size:13px}
+    .credit{opacity:0.9}
+
+    /* accessible focus */
+    a:focus, button:focus{outline:3px solid rgba(125,211,252,0.14);outline-offset:3px}
+
+    /* small forms */
+    .form-row{display:flex;gap:8px;align-items:center}
+    input[type="text"]{flex:1;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--white)}
+    .hint{font-size:12px;color:var(--muted);margin-top:8px}
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <header>
+      <div class="logo" aria-hidden>EP</div>
+      <div>
+        <h1>Equinox • Eclipse Portal — Seeds & Practice</h1>
+        <p class="lead">Practical ritual, daily tending, and noise-reduction tools to plant rooted 3D + evolutionary seeds.</p>
+      </div>
+    </header>
+
+    <main>
+      <!-- left: content -->
+      <div>
+        <section class="card" id="short-ritual" aria-labelledby="shortTitle">
+          <h2 id="shortTitle">10–15 Minute Equinox–Eclipse Seed Ritual</h2>
+          <p class="muted">A concise, repeatable ritual you can perform on the peak alignment night or day.</p>
+
+          <ol style="margin-top:12px">
+            <li><strong>Prepare (2 min)</strong> — quiet space, candle (or lamp), bowl of water/stone/plant as anchor.</li>
+            <li><strong>Breath alignment (2 min)</strong> — square breath (4-4-4-4). Feel the spine as the axis of balance.</li>
+            <li><strong>Dual seeding (5 min)</strong> — say aloud one practical 3D seed and one evolutionary seed while tracing a shape (circle/triangle) in the air or on paper.</li>
+            <li><strong>Polarity collapse (3 min)</strong> — hold an unrest and its opposite together until tension softens.</li>
+            <li><strong>Closing offering (1–2 min)</strong> — pour a little water onto soil or exhale into the sky; say gratitude; sit in stillness.</li>
+          </ol>
+
+          <div style="margin-top:14px" class="form-row" aria-label="Seeds">
+            <input id="seed3" type="text" placeholder="Your 3D seed (e.g., 'health in my body')" />
+            <input id="seedE" type="text" placeholder="Your evolutionary seed (e.g., 'greater compassion')" />
+            <button class="btn" id="saveSeeds">Save</button>
+          </div>
+          <p id="saveHint" class="hint">Saved seeds appear as pills below—click to copy when you need them.</p>
+
+          <div style="margin-top:12px" id="seedList" aria-live="polite"></div>
+        </section>
+
+        <section class="card" style="margin-top:18px" id="daily-practice">
+          <h2>Daily Portal Practice (5–7 min)</h2>
+          <p class="muted">Run this micro-practice morning & evening during the portal window (a few days before and after).</p>
+
+          <div class="grid-2" style="margin-top:12px">
+            <div>
+              <h3 style="margin:0;font-size:15px">1 • Ground (1 min)</h3>
+              <p class="tiny" style="margin-top:6px">Feet on the floor or stand outside. Visualize roots into the earth. Inhale deeply, exhale with a soft sigh.</p>
+            </div>
+            <div>
+              <h3 style="margin:0;font-size:15px">2 • Breath Reset (2 min)</h3>
+              <p class="tiny" style="margin-top:6px">Inhale 4, hold 2, exhale 6. Longer exhale clears nervous-system static.</p>
+            </div>
+          </div>
+
+          <div style="margin-top:10px">
+            <h3 style="margin:0;font-size:15px">3 • Seed Recall (2 min)</h3>
+            <p class="tiny" style="margin-top:6px">Quietly repeat both seeds as short phrases. Hold them as two lights in your chest.</p>
+          </div>
+
+          <div style="margin-top:10px">
+            <h3 style="margin:0;font-size:15px">4 • Polarity Sweep (1–2 min)</h3>
+            <p class="tiny" style="margin-top:6px">Pair any tension with its opposite and exhale both into the earth. Let the soil compost them.</p>
+          </div>
+
+          <div style="margin-top:12px">
+            <button class="btn" id="startMicro">Start 5-minute timer</button>
+            <span class="tiny" id="timerReadout" style="margin-left:12px"></span>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:18px" id="deep-ritual">
+          <h2>Deep Ritual — Peak Ceremony (20–30 min)</h2>
+          <p class="muted">If you want to go deeper at peak eclipse/equinox time. Use a larger container (outdoors, circle of stones), extended breath cycles and a longer polarity collapse phase.</p>
+
+          <ul class="clean">
+            <li><strong>Set sanctuary (5 min)</strong> — light candle, set anchor objects, call witnesses (names of people, ancestors, or symbolic allies).</li>
+            <li><strong>Extended breath (5 min)</strong> — 6 in / 3 hold / 8 out. Repeat 8 times.</li>
+            <li><strong>Seed planting with gesture (5–8 min)</strong> — plant the 3D seed physically (plant/stone), speak the evolutionary seed aloud and mark with a spiral or triangle around the anchor.</li>
+            <li><strong>Integration (5–8 min)</strong> — remain in silence; journal a sentence; give a tangible offering; close with gratitude.</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:18px" id="noise-reduction">
+          <h2>Noise-Reduction: Practical Tips</h2>
+          <p class="muted">Noise is amplified in portals. Use these simple guardrails.</p>
+
+          <div class="accordion-item">
+            <div class="acc-head" tabindex="0" data-acc="acc1">
+              <div><strong>Digital hygiene</strong><div class="tiny muted">reduce feeds, pause social scrolling</div></div>
+              <div class="tiny muted">▸</div>
+            </div>
+            <div class="acc-body" id="acc1">
+              <p>Turn off push notifications for the portal window. Create 1–2 short 'check' windows for messages — outside these, do not engage. Use a single trusted news source if required.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div class="acc-head" tabindex="0" data-acc="acc2">
+              <div><strong>Body coherence</strong><div class="tiny muted">walk, stretch, yoga</div></div>
+              <div class="tiny muted">▸</div>
+            </div>
+            <div class="acc-body" id="acc2">
+              <p>20–30 minutes gentle movement daily grounds electrical charge. When you feel wired, do a 3-minute dynamic stretch or short walk to discharge mental static before practice.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div class="acc-head" tabindex="0" data-acc="acc3">
+              <div><strong>Sonic clarity</strong><div class="tiny muted">hum, chant, single-tone</div></div>
+              <div class="tiny muted">▸</div>
+            </div>
+            <div class="acc-body" id="acc3">
+              <p>Humming on the exhale for 60–90 seconds calms the nervous system. If you use a pitch, choose a comfortable resonant tone and repeat for several breaths.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <div class="acc-head" tabindex="0" data-acc="acc4">
+              <div><strong>Boundaries of input</strong><div class="tiny muted">food, media, company</div></div>
+              <div class="tiny muted">▸</div>
+            </div>
+            <div class="acc-body" id="acc4">
+              <p>Keep diet simple and light near the peak; avoid heavy stimulants. Choose company that stabilizes rather than dramatizes. Each input is a seed—guard them.</p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- right: sidebar -->
+      <aside>
+        <section class="card" aria-labelledby="whyId">
+          <h2 id="whyId">Why plant during a portal?</h2>
+          <p class="muted">The field is in temporary phase-alignment: your intention couples more strongly with recursive scaffolds. That amplifies the power of what you seed—so tend your clarity and humility.</p>
+        </section>
+
+        <section class="card" style="margin-top:18px" aria-labelledby="quickTips">
+          <h2 id="quickTips">Quick Tips</h2>
+          <ul class="clean">
+            <li><span class="seed-pill">Long exhale = fastest quiet</span></li>
+            <li class="muted" style="margin-top:8px">Pair opposites to resolve them (e.g., fear + trust)</li>
+            <li class="muted" style="margin-top:8px">Offerings close the loop — give back a little</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:18px" aria-labelledby="tools">
+          <h2 id="tools">Tools</h2>
+          <p class="muted">Practical helpers to increase uptake</p>
+          <ul class="clean">
+            <li>Small plant or stone (anchor)</li>
+            <li>Journal & pen (integration)</li>
+            <li>Quiet timer (5/15/30 min)</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:18px" aria-labelledby="contact">
+          <h2 id="contact">Save & Share</h2>
+          <p class="muted">Copyable seeds let you paste into notes or messages.</p>
+          <div style="margin-top:6px" class="form-row">
+            <button class="btn" id="copyAll">Copy saved seeds</button>
+            <button class="btn ghost" id="clearSeeds">Clear</button>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <footer>
+      <div class="credit">Built for the portal — simple, pragmatic, service-aligned.</div>
+      <div class="muted tiny">Tip: keep this page offline during ceremony to reduce external noise.</div>
+    </footer>
+  </div>
+
+  <script>
+    // simple seed save + UI
+    const seed3 = document.getElementById('seed3');
+    const seedE = document.getElementById('seedE');
+    const saveBtn = document.getElementById('saveSeeds');
+    const seedList = document.getElementById('seedList');
+    const copyAll = document.getElementById('copyAll');
+    const clearSeeds = document.getElementById('clearSeeds');
+    const timerBtn = document.getElementById('startMicro');
+    const timerReadout = document.getElementById('timerReadout');
+
+    // load from localStorage
+    let seeds = JSON.parse(localStorage.getItem('portalSeeds')||'[]');
+    function renderSeeds(){
+      seedList.innerHTML = '';
+      seeds.forEach((s, i)=> {
+        const div = document.createElement('div');
+        div.style.marginTop = '8px';
+        div.innerHTML = `
+          <span class="seed-pill" role="button" tabindex="0" data-i="${i}" title="Click to copy">${s}</span>
+          <button class="btn ghost" data-del="${i}" style="margin-left:8px">Del</button>
+        `;
+        seedList.appendChild(div);
+      });
+    }
+    renderSeeds();
+
+    saveBtn.addEventListener('click', ()=>{
+      const a = seed3.value.trim();
+      const b = seedE.value.trim();
+      if(a) seeds.push(a);
+      if(b) seeds.push(b);
+      localStorage.setItem('portalSeeds', JSON.stringify(seeds));
+      seed3.value=''; seedE.value='';
+      renderSeeds();
+    });
+
+    seedList.addEventListener('click', (ev)=>{
+      const pill = ev.target.closest('.seed-pill');
+      if(pill){
+        const text = pill.textContent;
+        navigator.clipboard?.writeText(text).catch(()=>{});
+        pill.style.outline = '2px solid rgba(125,211,252,0.2)';
+        setTimeout(()=>pill.style.outline='',800);
+      }
+      const del = ev.target.getAttribute('data-del');
+      if(del !== null){
+        seeds.splice(Number(del),1);
+        localStorage.setItem('portalSeeds', JSON.stringify(seeds));
+        renderSeeds();
+      }
+    });
+
+    copyAll.addEventListener('click', ()=>{
+      if(seeds.length === 0) {
+        navigator.clipboard?.writeText('No seeds saved.') ;
+        return;
+      }
+      const joined = seeds.join(' \n— ');
+      navigator.clipboard?.writeText(joined).then(()=>{
+        copyAll.textContent = 'Copied ✓';
+        setTimeout(()=>copyAll.textContent='Copy saved seeds',1200);
+      }).catch(()=>{});
+    });
+
+    clearSeeds.addEventListener('click', ()=>{
+      if(!confirm('Clear all saved seeds?')) return;
+      seeds = [];
+      localStorage.removeItem('portalSeeds');
+      renderSeeds();
+    });
+
+    // accordion
+    document.querySelectorAll('.acc-head').forEach(h=>{
+      h.addEventListener('click', toggleAcc);
+      h.addEventListener('keydown', (e)=>{ if(e.key==='Enter' || e.key===' ') { e.preventDefault(); toggleAcc.call(h); }});
+    });
+    function toggleAcc(){
+      const id = this.dataset.acc;
+      const body = document.getElementById(id);
+      const showing = body.classList.toggle('show');
+      // rotate arrow text
+      const arrow = this.querySelector('div.tiny')||this.lastElementChild;
+      if(showing){ arrow.textContent='▾'; } else { arrow.textContent='▸'; }
+    }
+
+    // simple 5 minute micro-timer (counts down 5:00)
+    let timerInt=null;
+    timerBtn.addEventListener('click', ()=>{
+      if(timerInt){ clearInterval(timerInt); timerInt=null; timerBtn.textContent='Start 5-minute timer'; timerReadout.textContent=''; return; }
+      let t = 300; timerBtn.textContent='Stop';
+      updateReadout();
+      timerInt = setInterval(()=>{ t--; updateReadout(); if(t<=0){ clearInterval(timerInt); timerInt=null; timerBtn.textContent='Start 5-minute timer'; timerReadout.textContent='Done — settle for 30s'; setTimeout(()=>timerReadout.textContent='',4000); } }, 1000);
+      function updateReadout(){ const m=Math.floor(t/60); const s=String(t%60).padStart(2,'0'); timerReadout.textContent = `${m}:${s}`; }
+    });
+
+    // copy on click of pills created dynamically
+    // (already handled above)
+
+    // small accessibility: show keyboard hint
+    document.addEventListener('keydown', (e)=> {
+      if(e.key==='/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
+        e.preventDefault();
+        seed3.focus();
+      }
+    });
+
+    // small safe-fallback for clipboard if not supported
+    if(!navigator.clipboard){
+      copyAll.title = 'Clipboard not supported in this browser';
+    }
+  </script>
+</body>
+</html>
